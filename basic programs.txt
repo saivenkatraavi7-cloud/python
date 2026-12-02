@@ -1,0 +1,162 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> #Variables
+>>> print(3+8)
+11
+>>> a=10
+>>> print(a)
+10
+>>> b=5
+>>> print(b)
+5
+>>> a4=9
+>>> print(a4)
+9
+>>> name="sai"
+>>> print(name)
+sai
+>>> city="ballari"
+>>> print(city)
+ballari
+>>> country=India
+Traceback (most recent call last):
+  File "<pyshell#12>", line 1, in <module>
+    country=India
+NameError: name 'India' is not defined
+>>> country="India"
+>>> print(country)
+India
+>>> _=7
+>>> print(_)
+7
+>>> first_name="sai"
+print(first_name)
+sai
+lastname='venkat"
+SyntaxError: unterminated string literal (detected at line 1)
+print(lastname)
+Traceback (most recent call last):
+  File "<pyshell#20>", line 1, in <module>
+    print(lastname)
+NameError: name 'lastname' is not defined
+lastname="venkat"
+print(lastname)
+venkat
+fname="sai"
+lname="venkat"
+print(fnmae+lname)
+Traceback (most recent call last):
+  File "<pyshell#25>", line 1, in <module>
+    print(fnmae+lname)
+NameError: name 'fnmae' is not defined. Did you mean: 'fname'?
+print(fname+lname)
+saivenkat
+print(fname+""+lname)
+saivenkat
+print(fname+" "+lname)
+sai venkat
+a,b=2,3
+print(a,b)
+2 3
+print(a+b)
+5
+a=3;b=8
+print(a+b)
+11
+a=5
+b==7
+False
+print(a*b)
+40
+a,b,c,d=1,2,3,4
+print(a,b,c,d)
+1 2 3 4
+a=b=c=10
+print(a,b,c)
+10 10 10
+a,b,c=(2,3,4)
+print(a,b,c)
+2 3 4
+a=6
+print(a)
+6
+b=1,2,3
+c=2,3,4
+print(a,b)
+6 (1, 2, 3)
+del a
+print(a,b)
+Traceback (most recent call last):
+  File "<pyshell#49>", line 1, in <module>
+    print(a,b)
+NameError: name 'a' is not defined. Did you mean: 'a4'?
+print(b)
+(1, 2, 3)
+a,b=10,20
+a,b-b,a
+(10, 0, 10)
+a,b=b,a
+print(a,b)
+20 10
+a=3
+type(a)
+<class 'int'>
+b=6.7
+type(b)
+<class 'float'>
+c="python"
+type(c)
+<class 'str'>
+d=3+9j
+type(d)
+<class 'complex'>
+e=9j
+type(e)
+<class 'complex'>
+f=True
+type(f)
+<class 'bool'>
+g=False
+type(g)
+<class 'bool'>
+a=3
+
+#datatype conversion
+int(8)
+8
+int(242.32)
+242
+int(True)
+1
+int(False)
+0
+float(7)
+7.0
+float(34567.45678)
+34567.45678
+float(True)
+1.0
+float(False)
+0.0
+str(7)
+'7'
+str(5.9)
+'5.9'
+str(5+9j)
+'(5+9j)'
+str("hi")
+'hi'
+str(True)
+'True'
+str(False)
+'False'
+complex(7)
+(7+0j)
+complex(5.6)
+(5.6+0j)
+complex(7+7j)
+(7+7j)
+complex(True)
+(1+0j)
+complex(False)
+0j
