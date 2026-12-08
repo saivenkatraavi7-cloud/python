@@ -1,0 +1,89 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> #negative striding
+>>> a="python course"
+>>> a[-1:-12:-3]
+'eu h'
+>>> a[-1:-13:-4]
+'eoo'
+>>> a[-2:-10:-4]
+'sc'
+>>> a[-5:-13:-1]
+'oc nohty'
+>>> a[8:3:1]
+''
+>>> a[3:8:1]
+'hon c'
+>>> a[::-1]
+'esruoc nohtyp'
+>>> a[::1]
+'python course'
+>>> #string methods
+>>> #len()
+>>> a="codegnan"
+>>> len(a)
+8
+>>> b="python program"
+>>> len(b)
+14
+>>> a=""
+>>> len(a)
+0
+>>> d=" "
+len(d)
+1
+#count()
+a= "hi how are you bro"
+a.count(" ")
+4
+a.count(s)
+Traceback (most recent call last):
+  File "<pyshell#23>", line 1, in <module>
+    a.count(s)
+NameError: name 's' is not defined
+a.count(i)
+Traceback (most recent call last):
+  File "<pyshell#24>", line 1, in <module>
+    a.count(i)
+NameError: name 'i' is not defined. Did you mean: 'id'?
+a.("i")
+SyntaxError: invalid syntax
+a.count(i)
+Traceback (most recent call last):
+  File "<pyshell#26>", line 1, in <module>
+    a.count(i)
+NameError: name 'i' is not defined. Did you mean: 'id'?
+a.count("i")
+1
+#mistakes to avoid are those above
+#find a string
+a="python"
+a[2]
+'t'
+a.find("t")
+2
+#2 is the index
+a.find("o")
+4
+#escape sequence
+#n--> new line
+#t--> tab spce
+a="name\nmobilno\tmailid\ncollege\tbranch"
+print(a)
+name
+mobilno	mailid
+college	branch
+college	branchcollege	branch
+SyntaxError: invalid syntax
+a="name:sai\nmobileno:123456789\tmailid:hey@gmeil.com\ncollege:svit\tbranch:cse(aiml)"
+print(a)
+name:sai
+mobileno:123456789	mailid:hey@gmeil.com
+college:svit	branch:cse(aiml)
+#replace()
+a="wait until you succeed"
+a.replace("wait","work")
+'work until you succeed'
+a=a.replace
+print(a)
+<built-in method replace of str object at 0x00000238D6FD39F0>
