@@ -1,0 +1,150 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+#List[]
+a=[7,7.7,"mike",7+9j,True,False]
+print(a)
+[7, 7.7, 'mike', (7+9j), True, False]
+type(a)
+<class 'list'>
+#append
+a=["python","java","c","c++"]
+a.append("ml")
+print(a)
+['python', 'java', 'c', 'c++', 'ml']
+#extend()
+a.extend(["ai","ds"])
+print(a)
+['python', 'java', 'c', 'c++', 'ml', 'ai', 'ds']
+#in append()
+a.append(["ai","ds"]
+print(a)
+         
+SyntaxError: '(' was never closed
+a.appent(["ai","ds"])
+Traceback (most recent call last):
+  File "<pyshell#15>", line 1, in <module>
+    a.appent(["ai","ds"])
+AttributeError: 'list' object has no attribute 'appent'. Did you mean: 'append'?
+a.append(["ai","ds"])
+a
+['python', 'java', 'c', 'c++', 'ml', 'ai', 'ds', ['ai', 'ds']]
+#insert
+a.insert(2,"aiml")
+a
+['python', 'java', 'aiml', 'c', 'c++', 'ml', 'ai', 'ds', ['ai', 'ds']]
+#sort()
+a=["python","java","c","c++","html","ml","ai"]
+a.sort()
+a
+['ai', 'c', 'c++', 'html', 'java', 'ml', 'python']
+b=[1,7,2,8,3,9,4,5]
+b.sort()
+b
+[1, 2, 3, 4, 5, 7, 8, 9]
+#reverse()
+a=["namaste","hello","hi"]
+a.reverse()
+a
+['hi', 'hello', 'namaste']
+#index
+a=["how","are","you"]
+a.index(1)
+Traceback (most recent call last):
+  File "<pyshell#34>", line 1, in <module>
+    a.index(1)
+ValueError: list.index(x): x not in list
+a.index("hello")
+Traceback (most recent call last):
+  File "<pyshell#35>", line 1, in <module>
+    a.index("hello")
+ValueError: list.index(x): x not in list
+a.index("how")
+0
+a.index("you")
+2
+a.pop()
+'you'
+a.pop(0)
+'how'
+a
+['are']
+a.append("hey")
+a
+['are', 'hey']
+#remove
+a.remove("hey")
+a
+['are']
+a.pop(0)
+'are'
+a
+[]
+#copy
+a=["ap","ts","ka"]
+a.copy()
+['ap', 'ts', 'ka']
+a=["my","name","is","mike"]
+len(a)
+4
+a="python"
+len(a)
+6
+a=["python"]
+len(a)
+1
+#Tuple()
+a=("2,3.5,"python",7+7j,True,False")
+SyntaxError: invalid syntax. Is this intended to be part of the string?
+a=(2,3.5,"python",7+7j,True,False)
+print(a)
+(2, 3.5, 'python', (7+7j), True, False)
+type(a)
+<class 'tuple'>
+len(a)
+6
+a.index(False)
+5
+a.count("python")
+1
+#sets{}
+a={2,5.6,"mike",7+9j,True,False}
+print(a)
+{False, True, 2, (7+9j), 5.6, 'mike'}
+b={1,9,5,3,6,9,6,2,1,6,7,3,2}
+print(b)
+{1, 2, 3, 5, 6, 7, 9}
+type(a)
+<class 'set'>
+a={1,2,3,4,5,6}
+b={4,5,6}
+>>> a.issubset(b)
+False
+>>> b.issubset(a)
+True
+>>> #superset
+>>> a={4,5,6,7,8,9,10}
+>>> b={8,9,10}
+>>> a.issuperset(b)
+True
+>>> b.issuperset(a)
+False
+>>> #union
+>>> a={1,2,3,4,5,6}
+>>> b={6,7,8,9,10}
+>>> a.union(b)
+{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+>>> #intersection
+>>> a.intersection(b)
+{6}
+>>> #symmetric difference
+>>> a={3,4,5,6,7,8}
+>>> b={1,6,7,8,9,10}
+>>> a.symmetric_difference(b)
+{1, 3, 4, 5, 9, 10}
+>>> #difference
+>>> a={6,7,8,9,10,11}
+>>> b={1,3,4,5,6,7,8,12}
+>>> a.difference(b)
+{9, 10, 11}
+>>> b.difference(a)
+{1, 3, 4, 5, 12}
