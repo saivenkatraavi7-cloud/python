@@ -1,0 +1,40 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+>>> #upper
+>>> a="git hub"
+>>> a.upper()
+'GIT HUB'
+>>> #lower
+>>> b="HELLO GUYS"
+>>> b.lower()
+'hello guys'
+>>> #capitalization
+>>> c="hi my name is mike"
+>>> c.capitalize()
+'Hi my name is mike'
+>>> #title
+>>> d="i am learning python "
+>>> d.title()
+'I Am Learning Python '
+>>> a="hello"
+>>> a.isupper()
+False
+>>> a.islower()
+True
+>>> a.isalpha()
+True
+>>> a.isdigit()
+False
+>>> b=:hello world"
+SyntaxError: unterminated string literal (detected at line 1)
+>>> b="hello world"
+>>> b.isalpha()
+False
+c="helloworld'
+SyntaxError: unterminated string literal (detected at line 1)
+c="helloworld"
+c.isalpha()
+True
+d="1234567"
+d.isdigit()
+True
