@@ -1,0 +1,83 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+a={5,6,7,8,9,10}
+b={1,2,3,4,5,6}
+a.update(b)
+a
+{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+b.update(a)
+b
+{1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+#intersection update
+a={10,11,12,13,14,15}
+b={13,14,15,16,17}
+a.intersection_update(b)
+a
+{13, 14, 15}
+b.intersection_update(a)
+b
+{13, 14, 15}
+#difference update()
+a={3,4,5,6,7,8,9}
+b={6,7,8,9,10,11}
+a.difference_update(a)
+a
+set()
+print(a)
+set()
+a.difference_update(b)
+a
+set()
+a={3,4,5,6,7,8,9}
+b={6,7,8,9,10,11}
+a.difference_update(b)
+a
+{3, 4, 5}
+b.difference_update(a)
+b
+{6, 7, 8, 9, 10, 11}
+#symmetric_difference_update()
+a={3,4,5,6,9,10,11,12}
+b={6,7,8,9,10,13,14,15}
+a.symmetric
+Traceback (most recent call last):
+  File "<pyshell#30>", line 1, in <module>
+    a.symmetric
+AttributeError: 'set' object has no attribute 'symmetric'
+
+a.symmetric_difference_update(b)
+a
+{3, 4, 5, 7, 8, 11, 12, 13, 14, 15}
+b.symmetric_difference_update(a)
+b
+{3, 4, 5, 6, 9, 10, 11, 12}
+>>> #discard
+>>> a={4,5,6,7,8,9,10}
+>>> a.discard(7)
+>>> a
+{4, 5, 6, 8, 9, 10}
+>>> #copu()
+>>> #copy()
+>>> a.copy()
+{4, 5, 6, 8, 9, 10}
+>>> #clear
+>>> a.clear()
+>>> a
+set()
+>>> #add
+>>> a={4,5,6}
+>>> a.add(7)
+>>> a
+{4, 5, 6, 7}
+>>> #disjoint()
+>>> a={5.6.7.8.9}
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+>>> a={5,6,7,8,9}
+>>> b=
+SyntaxError: invalid syntax
+>>> b={1,2,3,4}
+>>> a.isdisjoint(b)
+True
+>>> a={1,2,3}
+>>> len(a)
+3
