@@ -1,0 +1,59 @@
+Python 3.14.8 (tags/v3.14.8:8e6e75d, Sep 30 2026, 18:19:33) [MSC v.1944 64 bit (AMD64)] on win32
+Enter "help" below or click "Help" above for more information.
+#Dict{}
+a={"name":"mike","year":2026,"month":12}
+print(a)
+{'name': 'mike', 'year': 2026, 'month': 12}
+type(a)
+<class 'dict'>
+#dict methods
+#key()
+a.key()
+Traceback (most recent call last):
+  File "<pyshell#6>", line 1, in <module>
+    a.key()
+AttributeError: 'dict' object has no attribute 'key'. Did you mean: 'keys'?
+a.keys()
+dict_keys(['name', 'year', 'month'])
+a.values()
+dict_values(['mike', 2026, 12])
+a.items()
+dict_items([('name', 'mike'), ('year', 2026), ('month', 12)])
+#update()
+a={"year":2026,"month":"dec"}
+a.update({"date":14})
+a
+{'year': 2026, 'month': 'dec', 'date': 14}
+#for more tha 1 value
+a.update({"hour":7,"min":20})
+>>> a
+{'year': 2026, 'month': 'dec', 'date': 14, 'hour': 7, 'min': 20}
+>>> #pop()
+>>> 
+>>> a={"colour":"black","food":"biriyani","dessert":"icecream"}
+>>> a.pop("dessert")
+'icecream'
+>>> a
+{'colour': 'black', 'food': 'biriyani'}
+>>> a.popitem()
+('food', 'biriyani')
+>>> print(a)
+{'colour': 'black'}
+>>> #get()
+>>> a={"city":"ballari","state":"ka"}
+>>> a.get("city")
+'ballari'
+>>> a
+{'city': 'ballari', 'state': 'ka'}
+>>> #accessing
+>>> a["state"]
+'ka'
+>>> a={"name":["mike","dev"],"marks":[80,90]}
+>>> a.keys()
+dict_keys(['name', 'marks'])
+>>> a.values()
+dict_values([['mike', 'dev'], [80, 90]])
+>>> a.items()
+dict_items([('name', ['mike', 'dev']), ('marks', [80, 90])])
+>>> len(a)
+2
